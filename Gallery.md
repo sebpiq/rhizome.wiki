@@ -16,5 +16,5 @@ You can add your own!
 
 **The Projectionist Orchestra**. Live audio-visual performance, where the audience can control sound and visuals with their smartphones.
 
-[![see excerpt](http://i.vimeocdn.com/video/114578144_500x300.png)](http://vimeo.com/114578144)
+[![see excerpt](http://i.vimeocdn.com/video/500309305_500x300.png)](http://vimeo.com/114578144)
 
