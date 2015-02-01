@@ -16,10 +16,10 @@ You can add your own!
 
 [![see excerpt](http://img.youtube.com/vi/P1aj6vwFITI/0.jpg)](https://www.youtube.com/watch?v=P1aj6vwFITI)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/P1aj6vwFITI" frameborder="0" allowfullscreen></iframe>
-
+--------------------------------------
 
 **The Projectionist Orchestra**. Live audio-visual performance, where the audience can control sound and visuals with their smartphones.
 
 [![see excerpt](http://i.vimeocdn.com/video/500309305_500x300.png)](http://vimeo.com/114578144)
 
+--------------------------------------
