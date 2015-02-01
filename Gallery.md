@@ -1,8 +1,6 @@
 # Gallery
 
-This is a list of different projects realized by different people with rhizome : 
-
-You can add your own!
+This is a list of different projects realized by different people with rhizome. Contact me, or open a ticket to add your own!
 
 --------------------------------------
 
