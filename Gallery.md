@@ -6,7 +6,7 @@ You can add your own!
 
 **Jie Wei(截尾)**. Live audio-visual performance, where the audience can send comment directly to the projection realtime using their smartphones.
 
-VM("//player.vimeo.com/video/116726370?title=0&byline=0&portrait=0", width = 640, height = 360, print = FALSE)
+VM("116726370", width = 640, height = 360, print = FALSE)
 
 <iframe src="//player.vimeo.com/video/116726370?title=0&byline=0&portrait=0" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 
