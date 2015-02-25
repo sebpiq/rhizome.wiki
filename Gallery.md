@@ -12,7 +12,7 @@ This is a list of different projects realized by different people with rhizome. 
 
 **Fields**. Sound diffusion through audience's mobile devices. The connected phones and tablets become an array of speakers that the performers can control live.
 
-[![see excerpt](http://img.youtube.com/vi/P1aj6vwFITI/0.jpg)](https://www.youtube.com/watch?v=P1aj6vwFITI)
+[![see excerpt](http://img.youtube.com/vi/P1aj6vwFITI/0.jpg)](https://vimeo.com/120524097)
 
 --------------------------------------
 
@@ -21,3 +21,7 @@ This is a list of different projects realized by different people with rhizome. 
 [![see excerpt](http://i.vimeocdn.com/video/500309305_500x300.png)](http://vimeo.com/114578144)
 
 --------------------------------------
+
+**New Weave**. Live music performance where all is generated from small audio snippets recorded and sent by the audience members via their smartphones.
+
+[![see excerpt](https://i.vimeocdn.com/video/508312845_500x300.jpg)](https://vimeo.com/120474851)
