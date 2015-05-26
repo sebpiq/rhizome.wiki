@@ -25,3 +25,9 @@ This is a list of different projects realized by different people with rhizome. 
 **New Weave**. Live music performance where all is generated from small audio snippets recorded and sent by the audience members via their smartphones.
 
 [![see excerpt](https://i.vimeocdn.com/video/508312845_500x300.jpg)](https://vimeo.com/120474851)
+
+--------------------------------------
+
+**betav10** a performance where the audience converse via their smartphones and the performer then reflects the conversations through live audio-visuals. This performance focused on the topic of the upcoming Irish same-sex marriage referendum. It took place at 'Dance Limerick' church space in Limerick on Thursday May 7th as part of the 'Pigtown Scratchings' evening of performances.
+
+[![see excerpt](https://i.vimeocdn.com/video/518299107_500x300.jpg)](https://vimeo.com/127505360)
